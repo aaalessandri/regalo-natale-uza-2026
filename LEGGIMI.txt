@@ -1,0 +1,14 @@
+UZO & UZA
+
+Sito statico: carica tutto il contenuto di questa cartella sul tuo hosting,
+mantenendo le sottocartelle. Non serve nessuna build e nessun server particolare.
+I percorsi sono relativi, quindi funziona anche in una sottocartella del dominio.
+Per provarlo sul computer basta aprire index.html.
+
+Dove modificare (js/gioco.js):
+- PARTENZA e RITORNO: date del conto alla rovescia, in cima al file
+- FACT: battute del memory
+- Q: domande, risposte, indice della risposta giusta (parte da 0) e commento
+
+I testi della schermata iniziale e della carta d'imbarco sono in index.html.
+Il tag "robots" chiede ai motori di ricerca di non indicizzare la pagina.
